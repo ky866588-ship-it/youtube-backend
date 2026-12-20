@@ -8,9 +8,13 @@
   ],
   "license": "ISC",
   "author": "\"kamal\"",
-  "type": "commonjs",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.14"
   }
 }
